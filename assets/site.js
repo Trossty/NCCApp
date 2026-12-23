@@ -1,8 +1,7 @@
 // Uygulama mağazada yayına girince bağlantısını tırnakların içine yaz. Boşsa sayfalarda "Yakında" görünür.
-//   ios:     "https://apps.apple.com/app/id1234567890"
 //   android: "https://play.google.com/store/apps/details?id=com.campusgpa.app"
 const STORES = {
-  ios: "",
+  ios: "https://apps.apple.com/app/id6845036544",
   android: "",
 };
 

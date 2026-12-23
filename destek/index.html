@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="tr" data-tr="NCC App: sorun bildir" data-en="NCC App: report a problem">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NCC App: sorun bildir</title>
+<meta name="description" content="NCC App'te bir sorun mu var? Formu doldur, hesap açman gerekmez.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NCC App">
+<meta property="og:title" content="NCC App: sorun bildir">
+<meta property="og:description" content="NCC App'te bir sorun mu var? Formu doldur, hesap açman gerekmez.">
+<meta property="og:url" content="https://trossty.github.io/NCCApp/destek/">
+<meta property="og:image" content="https://trossty.github.io/NCCApp/assets/onizleme.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2a7a9b">
+<link rel="icon" href="../assets/icon.png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js"></script>
+</head>
+<body>
+<header class="wrap policy bar">
+<a class="name" href="../"><img src="../assets/icon.png" alt="" width="32" height="32">NCC App</a>
+<nav><button class="lang" type="button"><span class="tr" lang="en">English</span><span class="en" lang="tr">Türkçe</span></button></nav>
+</header>
+<main class="wrap policy">
+<h1><span class="tr">Sorun bildir</span><span class="en" lang="en">Report a problem</span></h1>
+<p><span class="tr">Hesap açman gerekmez, bir dakika sürer. Cevabı <a href="../#sss">sık sorulanlarda</a> da olabilir.</span><span class="en" lang="en">It takes a minute and needs no account. Your answer may also be in the <a href="../#sss">questions</a>.</span></p>
+<p class="short"><span class="tr">Şifreni, notlarını ya da mail içeriğini yazma. Gönderdiklerin Google Forms'ta saklanır, yalnızca geliştirici okur.</span><span class="en" lang="en">Don't write your password, grades or mail content. What you send is stored in Google Forms, and only the developer reads it.</span></p>
+<form class="report" action="https://docs.google.com/forms/d/e/1FAIpQLSdtncv9mAma2Vq3627yN-ccHj7YOSRkZrP6g13NnH2GHFzdGA/formResponse" method="post">
+<fieldset>
+<legend><span class="tr">Telefonun</span><span class="en" lang="en">Your phone</span></legend>
+<div class="chips">
+<label><input type="radio" name="entry.1853113848" value="iPhone" required><span>iPhone</span></label>
+<label><input type="radio" name="entry.1853113848" value="Android" required><span>Android</span></label>
+</div>
+</fieldset>
+<fieldset>
+<legend><span class="tr">Uygulamanın hangi bölümünde?</span><span class="en" lang="en">Where in the app?</span></legend>
+<div class="chips">
+<label><input type="radio" name="entry.1310028927" value="Giriş / Sign-in" required><span><span class="tr">Giriş</span><span class="en" lang="en">Sign-in</span></span></label>
+<label><input type="radio" name="entry.1310028927" value="Bugün / Today" required><span><span class="tr">Bugün</span><span class="en" lang="en">Today</span></span></label>
+<label><input type="radio" name="entry.1310028927" value="GPA" required><span>GPA</span></label>
+<label><input type="radio" name="entry.1310028927" value="ODTÜClass" required><span>ODTÜClass</span></label>
+<label><input type="radio" name="entry.1310028927" value="Mail" required><span>Mail</span></label>
+<label><input type="radio" name="entry.1310028927" value="Kampüs / Campus" required><span><span class="tr">Kampüs</span><span class="en" lang="en">Campus</span></span></label>
+<label><input type="radio" name="entry.1310028927" value="Diğer / Other" required><span><span class="tr">Diğer</span><span class="en" lang="en">Other</span></span></label>
+</div>
+</fieldset>
+<label for="what"><span class="tr">Ne oldu?</span><span class="en" lang="en">What happened?</span></label>
+<textarea id="what" name="entry.1491274897" rows="5" maxlength="5000" required></textarea>
+<label for="model"><span class="tr">Telefon modeli ve uygulama sürümü</span><span class="en" lang="en">Phone model and app version</span> <small><span class="tr">isteğe bağlı</span><span class="en" lang="en">optional</span></small></label>
+<input id="model" name="entry.1849691711" maxlength="200" placeholder="iPhone 15, 1.0">
+<label for="mail"><span class="tr">Cevap istersen e-postan</span><span class="en" lang="en">Your e-mail, if you want a reply</span> <small><span class="tr">isteğe bağlı</span><span class="en" lang="en">optional</span></small></label>
+<input id="mail" name="entry.112568831" type="email" maxlength="200" autocomplete="email">
+<button type="submit"><span class="tr">Gönder</span><span class="en" lang="en">Send</span></button>
+<p class="failed" role="alert" hidden><span class="tr">Gönderilemedi, yazdıkların duruyor. İnternetini kontrol edip yeniden dene ya da</span><span class="en" lang="en">It wasn't sent, and what you wrote is still here. Check your connection and try again, or use</span> <a href="https://docs.google.com/forms/d/e/1FAIpQLSdtncv9mAma2Vq3627yN-ccHj7YOSRkZrP6g13NnH2GHFzdGA/viewform" target="_blank" rel="noopener"><span class="tr">Google'daki formu kullan</span><span class="en" lang="en">the form on Google</span></a>.</p>
+</form>
+<div class="short sent" tabindex="-1" hidden><h2><span class="tr">Gönderildi, teşekkürler</span><span class="en" lang="en">Sent, thank you</span></h2><p><span class="tr">E-postanı yazdıysan cevap oraya gelir.</span><span class="en" lang="en">If you left your e-mail, the reply will go there.</span></p></div>
+</main>
+<script>
+// The answers go to the developer's Google Form. Each field's name is that question's number there, and the choices
+// must match its choices word for word: if the form's questions change, change them here too.
+const form = document.querySelector(".report");
+const mine = { ios: "iPhone", android: "Android" }[phone()];
+if (mine) form.querySelector(`[value="${mine}"]`).checked = true;
+
+form.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const button = form.querySelector("button"), failed = form.querySelector(".failed"), sent = document.querySelector(".sent");
+  button.disabled = true;
+  failed.hidden = true;
+  try {
+    // Google doesn't let another site read its answer, so only a connection problem shows up as an error.
+    await fetch(form.action, { method: "POST", mode: "no-cors", credentials: "omit", body: new URLSearchParams(new FormData(form)) });
+    form.hidden = true;
+    sent.hidden = false;
+    sent.focus();
+  } catch {
+    failed.hidden = false;
+  }
+  button.disabled = false;
+});
+</script>
+<footer class="wrap">
+<nav><a href="../ios/"><span class="tr">iOS gizlilik politikası</span><span class="en" lang="en">iOS privacy policy</span></a><a href="../android/"><span class="tr">Android gizlilik politikası</span><span class="en" lang="en">Android privacy policy</span></a><a href="https://github.com/Trossty/NCCApp/issues"><span class="tr">GitHub sorun sayfası</span><span class="en" lang="en">GitHub issues</span></a></nav>
+<p><span class="tr">NCC App bağımsız bir öğrenci uygulamasıdır, ODTÜ'nün resmî uygulaması değildir.</span><span class="en" lang="en">NCC App is an independent student app. It is not an official METU app.</span></p>
+</footer>
+</body>
+</html>
